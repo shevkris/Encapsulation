@@ -1,40 +1,25 @@
 package ru.stepup.payments;
 
+import ru.stepup.payments.Fraction;
+import ru.stepup.payments.Summa;
+
 public class Main {
     public static void main(String[] args) {
 
-        Fraction f1 = new Fraction(3, 4);
-        Fraction f2 = new Fraction(5, 2);
-        Fraction f3 = new Fraction(7, 3);
+        System.out.println("1. Первое выражение:");
+        Number[] expr1 = {2, new Fraction(3, 5), 2.3};
 
-        System.out.println("Созданные дроби:");
-        System.out.println("f1 = " + f1);
-        System.out.println("f2 = " + f2);
-        System.out.println("f3 = " + f3);
+        Summa.printSum("2 + 3/5 + 2.3", expr1);
 
-        System.out.println("1. intValue():");
-        System.out.println("f1.intValue() = " + f1.intValue());
-        System.out.println("f2.intValue() = " + f2.intValue());
-        System.out.println("f3.intValue() = " + f3.intValue());
+        System.out.println("2. Второе выражение:");
+        Number[] expr2 = {3.6, new Fraction(49, 12), 3, new Fraction(3, 2)};
 
-        System.out.println("\n2. doubleValue():");
-        System.out.println("f1.doubleValue() = " + f1.doubleValue() );
-        System.out.println("f2.doubleValue() = " + f2.doubleValue());
-        System.out.println("f3.doubleValue() = " + f3.doubleValue());
+        Summa.printSum("3.6 + 49/12 + 3 + 3/2", expr2);
 
-        System.out.println("\n3. floatValue():");
-        System.out.println("f1.floatValue() = " + f1.floatValue());
-        System.out.println("f2.floatValue() = " + f2.floatValue());
-        System.out.println("f3.floatValue() = " + f3.floatValue());
+        System.out.println("3. Третье выражение:");
+        Number[] expr3 = {new Fraction(1, 3), 1};
 
-        System.out.println("\n4. longValue():");
-        System.out.println("f1.longValue() = " + f1.longValue());
-        System.out.println("f2.longValue() = " + f2.longValue());
-        System.out.println("f3.longValue() = " + f3.longValue());
+        Summa.printSum("1/3 + 1", expr3);
 
-        System.out.println("\n5. byteValue() и shortValue():");
-        System.out.println("f1.byteValue() = " + f1.byteValue());
-        System.out.println("f2.shortValue() = " + f2.shortValue());
-        System.out.println("f3.shortValue() = " + f3.shortValue());
     }
 }
